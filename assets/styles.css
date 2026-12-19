@@ -592,7 +592,7 @@ h3 { font-size: 1.15rem; letter-spacing: -0.02em; }
   backdrop-filter: blur(14px);
   border-top: 1px solid var(--line-strong);
   padding: 6px 8px calc(6px + env(safe-area-inset-bottom));
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 6px;
 }
 .actionbar a {
@@ -1227,3 +1227,8 @@ h1, h2, h3, .brand-name, .btn { font-weight: 700; }
 @media (min-width: 1101px) and (max-width: 1280px) {
   .nav a { padding: 8px 5px; font-size: 0.84rem; }
 }
+
+.actionbar a.pin { color: var(--gold, #FFCC22); }
+.actionbar a { font-size: 0.66rem; }
+.map-card { scroll-margin-top: calc(var(--header-h, 68px) + 12px); }
+.footer-visits { margin: 10px 0 0; color: var(--muted); font-size: 0.85rem; text-align: center; }

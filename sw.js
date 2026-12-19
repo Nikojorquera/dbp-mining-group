@@ -1,4 +1,4 @@
-const CACHE = "dbp-mining-group-v2";
+const CACHE = "dbp-mining-group-v3";
 const ASSETS = [
   "./",
   "./index.html",
