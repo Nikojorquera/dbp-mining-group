@@ -1,4 +1,4 @@
-const CACHE = "dbp-mining-group-v1";
+const CACHE = "dbp-mining-group-v2";
 const ASSETS = [
   "./",
   "./index.html",
@@ -21,6 +21,7 @@ const ASSETS = [
   "./assets/img/reparacion_componentes_productos.webp",
   "./assets/img/mecanizado_cnc_mineria_dbp_4.webp",
   "./assets/img/sistema_apertura_mineria_dbp.webp",
+  "./assets/img/dbp_fabrica_mineria.webp",
   "./assets/fonts/lato-400-latin.woff2",
   "./assets/fonts/lato-400-ext.woff2",
   "./assets/fonts/lato-700-latin.woff2",
