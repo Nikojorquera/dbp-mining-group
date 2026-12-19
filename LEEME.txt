@@ -1,0 +1,34 @@
+DBP Mining Group — aplicación web (PWA)
+======================================
+
+Esta carpeta es una página instalable (se puede agregar a la
+pantalla de inicio del celular con el botón "Instalar app").
+
+Contenido, logo, imágenes y datos de contacto tomados de
+https://dbpmininggroup.com/ y sus páginas de servicios.
+
+Servicios incluidos:
+  - Repuestos de balde
+  - Reparación de componentes
+  - SMAGE (energía autónoma)
+  - Mocapack (embalaje reutilizable)
+  - Mecanizado CNC
+  - Soporte técnico en terreno
+
+Contacto:
+  WhatsApp +56 9 4147 2211 (botón de WhatsApp del sitio)
+  Teléfono +56 2 2544 4703
+  Correo   contacto@dbpmininggroup.com
+  Av. Cañaveral 1070, Bodega 6, Quilicura, Santiago, Chile
+
+Redes:
+  https://www.instagram.com/dbpmininggroup/
+  https://www.linkedin.com/company/dbp-mining-group/
+  https://www.youtube.com/@DBPMINING
+
+CÓMO VERLA EN TU COMPUTADOR
+---------------------------
+  python3 -m http.server 8080
+y entra a http://localhost:8080
+
+Publicación: pendiente de aprobación. GitHub Pages no está activado.
